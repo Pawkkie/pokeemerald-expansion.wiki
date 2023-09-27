@@ -1,1 +1,1 @@
-Welcome to the pokeemerald-expansion wiki!
+Go read the [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches) hosted on [Team Aqua's Asset Repo](https://github.com/Pawkkie/Team-Aquas-Asset-Repo) for details on my feature branches.
